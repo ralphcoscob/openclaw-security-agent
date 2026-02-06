@@ -1,0 +1,32 @@
+{
+  "name": "openclaw-security-agent",
+  "version": "1.0.0",
+  "description": "Comprehensive daily security scanner for OpenClaw installations",
+  "author": "Ralph <ralph.coscob@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ralphcoscob/openclaw-security-agent.git"
+  },
+  "keywords": [
+    "openclaw",
+    "security",
+    "scanner",
+    "clawdex",
+    "clawhavoc"
+  ],
+  "bin": {
+    "openclaw-security-agent": "./security-agent.sh"
+  },
+  "scripts": {
+    "install": "./install.sh",
+    "scan": "./security-agent.sh",
+    "scan:json": "./security-agent.sh -f json",
+    "scan:skills": "./security-agent.sh --skills-only"
+  },
+  "files": [
+    "security-agent.sh",
+    "install.sh",
+    "README.md"
+  ]
+}
